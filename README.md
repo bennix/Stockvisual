@@ -36,3 +36,5 @@ This is a stock chart application developed using Python and PyQt5. The applicat
 
 1. 克隆此仓库：
 1. Clone this repository:
+
+[MITNC-1.0](LICENSE) · [Independent work by bennix only / 仅限 bennix 可独立授权的原创内容](LICENSING.md)
